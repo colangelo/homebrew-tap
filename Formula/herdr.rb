@@ -1,47 +1,36 @@
 class Herdr < Formula
-  desc "Terminal workspace manager for AI coding agents"
-  homepage "https://github.com/colangelo/herdr"
-  version "0.7.4-ac"
+  desc "The herdr command, a link to herdr-max"
+  homepage "https://github.com/colangelo/herdr-max"
+  version "0.16.2"
   license "AGPL-3.0-or-later"
 
+  depends_on arch: :arm64
+
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/colangelo/herdr/releases/download/v#{version}/herdr-macos-aarch64"
-      sha256 "d7476c7e53ee755edf7a96d06217f42aa7f2b95a898ff857c0a929ac317445e8"
-    else
-      url "https://github.com/colangelo/herdr/releases/download/v#{version}/herdr-macos-x86_64"
-      sha256 "7896f0b265dfe4b26d5bab9947119b891bc438d396378da8b76880861e59b60f"
-    end
+    url "https://github.com/colangelo/herdr-max/releases/download/beta/herdr-macos-aarch64"
+    sha256 "cf6e558faf1d43c50a81b36c3b15631d16130fbf6da8b5c6f298c2ae30da96e4"
   end
 
-  on_linux do
-    if Hardware::CPU.arm?
-      url "https://github.com/colangelo/herdr/releases/download/v#{version}/herdr-linux-aarch64"
-      sha256 "af8352c3559f0a007481734869107e7de7e43cf07cca83d437b60e2caea81c91"
-    else
-      url "https://github.com/colangelo/herdr/releases/download/v#{version}/herdr-linux-x86_64"
-      sha256 "1c331cb08a38af5c9519ed4bc3c7e4e7a17195743d3cc58fba20a5278391ef1d"
-    end
-  end
+  depends_on "herdr-max"
 
   def install
-    binary = Dir["herdr-*"].first || "herdr"
-    bin.install binary => "herdr"
+    # An absolute link into opt, not install_symlink: that one resolves opt to the
+    # versioned keg, which a later `brew upgrade herdr-max` alone would delete.
+    bin.mkpath
+    (bin/"herdr").make_symlink Formula["herdr-max"].opt_bin/"herdr-max"
   end
 
   def caveats
     <<~EOS
-      herdr runs a persistent background server. To upgrade without killing your
-      running panes, migrate the server onto the new binary after upgrading:
+      herdr is a link to herdr-max; this formula only keeps the
+      command working. Use herdr-max, and drop this one when nothing
+      calls herdr any more:
 
-        brew upgrade herdr
-        herdr server live-handoff --import-exe "#{opt_bin}/herdr"
-
-      (self-update is disabled for Homebrew installs; use brew upgrade.)
+        brew uninstall herdr
     EOS
   end
 
   test do
-    assert_match "herdr #{version}", shell_output("#{bin}/herdr --version")
+    assert_match "herdr-max #{version}", shell_output("#{bin}/herdr --version")
   end
 end
