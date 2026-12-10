@@ -1,14 +1,14 @@
 class Herdr < Formula
   desc "The herdr command, a link to herdr-max"
   homepage "https://github.com/colangelo/herdr-max"
-  version "0.17.2"
+  version "0.17.3"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
 
   on_macos do
     url "https://github.com/colangelo/herdr-max/releases/download/beta/herdr-macos-aarch64"
-    sha256 "1d98ba0197a36b8ba9733b89d49ce6859b330e134aa3b4f728cf98bd239f2323"
+    sha256 "167a67221e009f42e95ea5cbd53e4739f88ba4121f38556746f6b7c5553ea25e"
   end
 
   depends_on "herdr-max"
