@@ -1,14 +1,14 @@
 class HerdrMax < Formula
   desc "Terminal workspace manager for AI coding agents (Herdr Max, beta channel)"
   homepage "https://github.com/colangelo/herdr-max"
-  version "0.21.0"
+  version "0.21.1"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
 
   on_macos do
     url "https://github.com/colangelo/herdr-max/releases/download/beta/herdr-macos-aarch64"
-    sha256 "74f3762b8e09707d35a5008ead52803b310eae7c7ba130096791e2e95709fb44"
+    sha256 "fa7fffb21f18472edafa44d92cb4b4933b5f1e7aae27f2ac6f6130dbee1b7b98"
   end
 
   def install
