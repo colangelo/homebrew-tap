@@ -5,25 +5,25 @@
 class Rtop < Formula
   desc "Resource monitor: btop++ rebuilt in Rust"
   homepage "https://github.com/colangelo/rtop"
-  url "https://github.com/colangelo/rtop/releases/download/v0.5.4/rtop-0.5.4-macos-arm64.tar.gz"
-  sha256 "a299d89ff8d4aa5fe67da7839b4cedbbd3b64002fa70d0a3823802dd0415d8c3"
+  url "https://github.com/colangelo/rtop/releases/download/v0.5.5/rtop-0.5.5-macos-arm64.tar.gz"
+  sha256 "7a68af03dd0cdd1bd403d81869503300a5ad855ae43633ab5ff053607d59c80a"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/colangelo/rtop/releases/download/v0.5.4/rtop-0.5.4-macos-x86_64.tar.gz"
-      sha256 "22ccfe21339aa5d4289162eff575f5d3168d9df12be6c5a2f603943fd554a1f8"
+      url "https://github.com/colangelo/rtop/releases/download/v0.5.5/rtop-0.5.5-macos-x86_64.tar.gz"
+      sha256 "a2d863615d751ab1bf264438711cfb019224baaac781e14a45a5565f73f915ea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/colangelo/rtop/releases/download/v0.5.4/rtop-0.5.4-linux-arm64.tar.gz"
-      sha256 "b35632e0334a7801265241e879d033c1269ec080425cc2834512deb7becdaeb6"
+      url "https://github.com/colangelo/rtop/releases/download/v0.5.5/rtop-0.5.5-linux-arm64.tar.gz"
+      sha256 "bf5cd17a45a7a9b33c9593cd85ef0ed9677e94f6b864b3e2a4e7dfbbde3070fc"
     end
     on_intel do
-      url "https://github.com/colangelo/rtop/releases/download/v0.5.4/rtop-0.5.4-linux-x86_64.tar.gz"
-      sha256 "23a147cd5d953546dcc1a0640d9cb850d83880f0de61bd121e2fd283b8b10bd3"
+      url "https://github.com/colangelo/rtop/releases/download/v0.5.5/rtop-0.5.5-linux-x86_64.tar.gz"
+      sha256 "8c7ba837bdecbf6330c0ec3bff5f1b01b0d1108c3837b9d2240df71087e14c95"
     end
   end
 
