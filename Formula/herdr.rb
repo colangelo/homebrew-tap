@@ -1,16 +1,16 @@
 class Herdr < Formula
   desc "The herdr command, a link to herdr-max"
   homepage "https://github.com/colangelo/herdr-max"
-  version "0.37.0"
+  version "0.38.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/colangelo/herdr-max/releases/download/beta/herdr-macos-aarch64"
-      sha256 "14ee6ebdbdfee0594ee806f4836b559473e7947f33afe8efee5a6cd810d8fe1e"
+      sha256 "b6a94d09dcb3016946f266c19097d0b4386a30895e18c952ea5df643d03e2512"
     else
       url "https://github.com/colangelo/herdr-max/releases/download/beta/herdr-macos-x86_64"
-      sha256 "feabe20fee4b81e0d8ca7565420dea804dce5945a7cf6214b0ece6bc40183103"
+      sha256 "8d20bd330699d42465237bb99fab53f2b96cd41fa582ce539e9041398eb9f30c"
     end
   end
 
