@@ -1,26 +1,26 @@
 class Hp < Formula
   desc "Prettyping-style HTTP(S) latency monitor"
   homepage "https://github.com/colangelo/HittyPing"
-  version "0.14.2"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/colangelo/HittyPing/releases/download/v#{version}/hp-darwin-arm64"
-      sha256 "5400afbbe912384de381b71dead8ca2f34827343f042c9a763fd8bb43274ae3f"
+      sha256 "a69e6265ae6ec86ad6f69537cedf93623e4264a767796d2f6d5aea43b475a16d"
     else
       url "https://github.com/colangelo/HittyPing/releases/download/v#{version}/hp-darwin-amd64"
-      sha256 "271a81c5dd0baf2f74e21ec7a0c8d0c4f3d3e1cc195f8461053a7db768afb14b"
+      sha256 "77fde6ed6e4384c09823eae143133bf6a1246819f29a739e8ef9e7f1edc9ae57"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/colangelo/HittyPing/releases/download/v#{version}/hp-linux-arm64"
-      sha256 "bffd6fb1d499fffe46e5e79930c1a916c47105b13b12708724b297af5abe405b"
+      sha256 "8c955e99897160bafb0ae054f9d1220ff8e81924b96a381c16c8b1e36105f1af"
     else
       url "https://github.com/colangelo/HittyPing/releases/download/v#{version}/hp-linux-amd64"
-      sha256 "d04232160da7064890bb448e75571c70c0967f3faf3d0a9cd83b73f81b2961f5"
+      sha256 "36857f77508b5ec137e75886d4de1bce4a7d47e304c05cc1ac5536b99b4d475c"
     end
   end
 
