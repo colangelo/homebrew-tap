@@ -1,16 +1,16 @@
 class HerdrMax < Formula
   desc "Terminal workspace manager for AI coding agents (Herdr Max, beta channel)"
   homepage "https://github.com/colangelo/herdr-max"
-  version "0.43.1"
+  version "0.44.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/colangelo/herdr-max/releases/download/beta/herdr-macos-aarch64"
-      sha256 "3e308e9ff59ed89d609ad5d6c30f5330b7b836b9dc0a39ff2ac8c487588da173"
+      sha256 "4705e6df5f6473e9ee07609b7425538cf1fc8a7945bdda73f600c5268085cfa8"
     else
       url "https://github.com/colangelo/herdr-max/releases/download/beta/herdr-macos-x86_64"
-      sha256 "3efcdff7d0292a7263732bd5bf1748c98ba90365fb70786d12ea41d9f3d14397"
+      sha256 "c2153b80fedda81ee214bc3ac6dee6164cfe34bd6e4d881d27d69e365e7694b0"
     end
   end
 
